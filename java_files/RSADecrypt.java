@@ -37,7 +37,7 @@ public class RSADecrypt {
                 writer.print(decode(third));
             }
         }
-        String message = "Decryption successful.\nMessage: " + outputFile;
+        String message = "Decryption successful.\nDecrypted text file: " + outputFile;
         System.out.println(message);
         JOptionPane.showMessageDialog(null, message, "RSA Decryption", JOptionPane.INFORMATION_MESSAGE);
     }
