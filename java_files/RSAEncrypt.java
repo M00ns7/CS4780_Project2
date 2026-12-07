@@ -1,4 +1,4 @@
-// Question 2: File Encryption
+// Task 2: File Encryption
 
 // Importing libraries 
 import java.io.IOException;
